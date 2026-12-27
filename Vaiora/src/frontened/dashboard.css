@@ -1,0 +1,155 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dashboard {
+  min-height: 100vh;
+  background: #090816;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  border-bottom: 1px solid #39334e;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.navbar h1 {
+  color: #a78bfa;
+  letter-spacing: 5px;
+  font-size: 28px;
+}
+
+.navbar button {
+  padding: 11px 24px;
+  background: linear-gradient(135deg, #a78bfa, #7046df);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(126, 87, 230, 0.3);
+}
+
+.dashboard-content {
+  padding: 65px 8%;
+}
+
+.welcome-label {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.dashboard-content h2 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.dashboard-subtitle {
+  color: #aaa5bd;
+  font-size: 15px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.dashboard-card {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #39334e;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  border-color: #9874f5;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card-icon {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.dashboard-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: white;
+}
+
+.dashboard-card p {
+  color: #aaa5bd;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dashboard-footer {
+  margin-top: 70px;
+  padding-top: 25px;
+  border-top: 1px solid #39334e;
+  text-align: center;
+  color: #8d86a5;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .navbar h1 {
+    font-size: 22px;
+    letter-spacing: 3px;
+  }
+
+  .navbar button {
+    padding: 9px 16px;
+  }
+
+  .dashboard-content {
+    padding: 40px 5%;
+  }
+
+  .dashboard-content h2 {
+    font-size: 28px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 30px;
+  }
+
+  .dashboard-card {
+    padding: 25px;
+  }
+
+  .dashboard-footer {
+    margin-top: 45px;
+  }
+}

@@ -1,0 +1,238 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090816;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at 15% 20%, #39246e 0%, transparent 35%),
+    radial-gradient(circle at 85% 80%, #22205d 0%, transparent 35%),
+    #090816;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 430px;
+  padding: 45px 38px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(15px);
+}
+
+.brand-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a78bfa, #6845dc);
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(130, 90, 230, 0.4);
+}
+
+.brand-name {
+  color: white;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 7px;
+}
+
+.tagline {
+  color: #a99acb;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+  margin-bottom: 38px;
+}
+
+.login-container h2 {
+  color: white;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #aaa5bd;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.login-container form {
+  text-align: left;
+}
+
+.login-container form > label {
+  display: block;
+  color: #e5e0f3;
+  font-size: 13px;
+  margin-bottom: 9px;
+  margin-top: 18px;
+}
+
+.login-container input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid #39334e;
+  border-radius: 11px;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-container input::placeholder {
+  color: #817a96;
+}
+
+.login-container input:focus {
+  border-color: #9874f5;
+  box-shadow: 0 0 0 3px rgba(152, 116, 245, 0.12);
+}
+
+.password-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-box input {
+  padding-right: 70px !important;
+}
+
+.password-box .toggle-password {
+  position: absolute;
+  right: 10px;
+  width: auto;
+  margin: 0;
+  padding: 6px 8px;
+  background: transparent;
+  color: #a78bfa;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.password-box .toggle-password:hover {
+  color: white;
+  transform: none;
+  box-shadow: none;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #aaa5bd;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.remember-label input {
+  accent-color: #9874f5;
+}
+
+.forgot-password {
+  color: #a78bfa;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: left;
+}
+
+.message.error {
+  color: #ff7777;
+}
+
+.message.success {
+  color: #65e6a1;
+}
+
+.message.info {
+  color: #a78bfa;
+}
+
+.login-container .login-button {
+  width: 100%;
+  margin-top: 28px;
+  padding: 15px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #a78bfa, #7046df);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container .login-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(126, 87, 230, 0.35);
+}
+
+.login-container .login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.footer-text {
+  color: #8d86a5;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 35px 23px;
+  }
+
+  .brand-name {
+    font-size: 27px;
+  }
+
+  .login-container h2 {
+    font-size: 24px;
+  }
+
+  .form-options {
+    align-items: flex-start;
+  }
+}
